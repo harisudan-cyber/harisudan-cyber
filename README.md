@@ -10,7 +10,7 @@
 
 ---
 
-## ✦ About
+## About
 
 I'm **Hari Sudan S**, a second-year B.E. Computer Science and Engineering student specializing in Cyber Security at **Karpagam Academy of Higher Education**.
 
@@ -18,14 +18,14 @@ I enjoy building useful software, strengthening my programming fundamentals, sol
 
 | Focus | Details |
 |:--|:--|
-| 🎓 Education | B.E. CSE (Cyber Security), 2nd Year |
-| 💻 Languages | C · C++ · Java |
-| 🌐 Web fundamentals | HTML · CSS |
-| 🧩 Current learning | Data Structures & Algorithms, Cybersecurity |
-| 🎯 Goal | Grow as a software professional with strong cybersecurity knowledge |
-| 🎧 Interests | Cricket · Music |
+| **Education** | B.E. CSE (Cyber Security), 2nd Year |
+| **Languages** | C · C++ · Java |
+| **Web fundamentals** | HTML · CSS |
+| **Current learning** | Data Structures & Algorithms, Cybersecurity |
+| **Goal** | Grow as a software professional with strong cybersecurity knowledge |
+| **Interests** | Cricket · Music |
 
-## ✦ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -41,9 +41,9 @@ I enjoy building useful software, strengthening my programming fundamentals, sol
 
 </div>
 
-## ✦ Featured Project
+## Featured Project
 
-### 🏨 Smart Hostel Management System
+### Smart Hostel Management System
 
 A project focused on making hostel activities easier to manage through a digital system.
 
@@ -52,43 +52,43 @@ A project focused on making hostel activities easier to manage through a digital
 - Room allocation and student management
 - Home-pass communication workflow
 
-## ✦ Certifications & Achievements
+## Certifications & Achievements
 
 - **NPTEL:** Ethics and Entrepreneurial Strategy
 - **English Typing:** Passed
 - Practising Data Structures & Algorithms and coding challenges
 - Exploring cybersecurity concepts
 
-## ✦ Coding Profile
+## Coding Profile
 
 <div align="center">
 
 <a href="https://leetcode.com/u/harisudans/">
-  <img src="https://leetcard.jacoblin.cool/harisudans?theme=dark&font=Inter&ext=heatmap" width="82%" alt="LeetCode profile statistics" />
+  <img src="https://leetcard.jacoblin.cool/harisudans?theme=dark&font=Inter&border=000000&background=000000&text=FFFFFF&title=FFFFFF&icon=FFFFFF" width="82%" alt="LeetCode profile statistics" />
 </a>
 
 </div>
 
-## ✦ GitHub Overview
+## GitHub Overview
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=harisudan-cyber&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=cbd5e1&icon_color=FFFFFF&rank_icon=github" height="165" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harisudan-cyber&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=cbd5e1" height="165" alt="Most used languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=harisudan-cyber&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&rank_icon=github" height="165" alt="GitHub statistics" />
 
-<img src="https://streak-stats.demolab.com?user=harisudan-cyber&hide_border=true&background=000000&ring=AAAAAA&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=cbd5e1&dates=888888" width="82%" alt="GitHub contribution streak" />
+
+<img src="https://streak-stats.demolab.com?user=harisudan-cyber&hide_border=true&background=000000&ring=AAAAAA&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=888888" width="82%" alt="GitHub contribution streak" />
 
 </div>
 
-## ✦ Contribution Snake
+## Contribution Snake
 
 <div align="center">
 
-![Contribution Snake](https://raw.githubusercontent.com/harisudan-cyber/harisudan-cyber/output/github-contribution-grid-snake.svg)
+<img src="https://raw.githubusercontent.com/harisudan-cyber/harisudan-cyber/output/github-contribution-grid-snake.svg" width="100%" alt="Monochrome contribution snake on a dark background" />
 
 </div>
 
-## ✦ Connect
+## Connect
 
 <div align="center">
 
