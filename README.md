@@ -84,7 +84,7 @@ A project focused on making hostel activities easier to manage through a digital
 
 </div>
 
-## Contribution Snake
+<img src="assets/section-snake.svg" width="100%" alt="Contribution Snake" />
 
 <div align="center">
 
