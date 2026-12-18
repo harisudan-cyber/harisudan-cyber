@@ -88,7 +88,7 @@ A project focused on making hostel activities easier to manage through a digital
 
 <div align="center">
 
-![Animated contribution snake](https://raw.githubusercontent.com/harisudan-cyber/harisudan-cyber/output/github-contribution-grid-snake.svg?v=silver-v4-20261218)
+![Animated contribution snake](https://raw.githubusercontent.com/harisudan-cyber/harisudan-cyber/output/github-contribution-grid-snake.svg?v=soft-silver-20261218)
 
 </div>
 
