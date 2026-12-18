@@ -2,9 +2,9 @@
 
 <img src="assets/portfolio.svg" width="100%" alt="Hari Sudan S — premium dark glass developer portfolio" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harisudan-cyber)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hari-sudan-s-571298378/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Practice-000000?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/harisudans/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harisudan-cyber)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hari-sudan-s-571298378/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Practice-161B22?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/harisudans/)
 
 </div>
 
@@ -29,15 +29,15 @@ I enjoy building useful software, strengthening my programming fundamentals, sol
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/VSCode-000000?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase-000000?style=for-the-badge&logo=firebase&logoColor=white" />
+<img src="https://img.shields.io/badge/C-161B22?style=for-the-badge&logo=c&logoColor=white" />
+<img src="https://img.shields.io/badge/C++-161B22?style=for-the-badge&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VSCode-161B22?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/Firebase-161B22?style=for-the-badge&logo=firebase&logoColor=white" />
 
 </div>
 
@@ -64,7 +64,7 @@ A project focused on making hostel activities easier to manage through a digital
 <div align="center">
 
 <a href="https://leetcode.com/u/harisudans/">
-  <img src="https://leetcard.jacoblin.cool/harisudans?theme=dark&font=Inter&border=000000&background=000000&text=FFFFFF&title=FFFFFF&icon=FFFFFF" width="82%" alt="LeetCode profile statistics" />
+  <img src="https://leetcard.jacoblin.cool/harisudans?theme=dark&font=Inter&border=000000&background=0D1117&text=E6EDF3&title=FFFFFF&icon=FFFFFF" width="82%" alt="LeetCode profile statistics" />
 </a>
 
 </div>
@@ -73,10 +73,10 @@ A project focused on making hostel activities easier to manage through a digital
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=harisudan-cyber&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&rank_icon=github" height="165" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api?username=harisudan-cyber&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&rank_icon=github" height="165" alt="GitHub statistics" />
 
 
-<img src="https://streak-stats.demolab.com?user=harisudan-cyber&hide_border=true&background=000000&ring=AAAAAA&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=888888" width="82%" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=harisudan-cyber&hide_border=true&background=0D1117&ring=8B949E&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=888888" width="82%" alt="GitHub contribution streak" />
 
 </div>
 
@@ -92,9 +92,9 @@ A project focused on making hostel activities easier to manage through a digital
 
 <div align="center">
 
-<a href="mailto:harisudans.gdr@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=FFFFFF" /></a>
-<a href="https://www.linkedin.com/in/hari-sudan-s-571298378/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" /></a>
-<a href="https://leetcode.com/u/harisudans/"><img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=FFFFFF" /></a>
+<a href="mailto:harisudans.gdr@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=FFFFFF" /></a>
+<a href="https://www.linkedin.com/in/hari-sudan-s-571298378/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" /></a>
+<a href="https://leetcode.com/u/harisudans/"><img src="https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=FFFFFF" /></a>
 
 <br/><br/>
 
