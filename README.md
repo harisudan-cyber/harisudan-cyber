@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/harisudan-cyber/harisudan-cyber/main/assets/portfolio.svg?v=milkyway-silver-20261218" width="100%" alt="Hari Sudan S — silver orbital cyber security developer portfolio" />
+<img src="https://raw.githubusercontent.com/harisudan-cyber/harisudan-cyber/main/assets/portfolio-galaxy.svg" width="100%" alt="Hari Sudan S — silver orbital cyber security developer portfolio" />
 
 <div align="center"><sub>✦ LEARN&nbsp; / &nbsp;BUILD&nbsp; / &nbsp;SECURE&nbsp; / &nbsp;REPEAT ✦</sub></div>
 
