@@ -1,52 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030407"/><stop offset=".55" stop-color="#090e17"/><stop offset="1" stop-color="#020307"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#cbd5e1" stop-opacity=".22"/><stop offset=".45" stop-color="#64748b" stop-opacity=".09"/><stop offset="1" stop-color="#0b1220" stop-opacity="0"/></radialGradient>
- <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#cbd5e1"/><stop offset="1" stop-color="#64748b"/></linearGradient>
- <linearGradient id="beam"><stop stop-color="#94a3b8" stop-opacity="0"/><stop offset=".5" stop-color="#e2e8f0" stop-opacity=".8"/><stop offset="1" stop-color="#94a3b8" stop-opacity="0"/></linearGradient>
- <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
- <filter id="soft"><feGaussianBlur stdDeviation="4"/></filter>
+ <radialGradient id="space"><stop stop-color="#172033"/><stop offset=".48" stop-color="#080d18"/><stop offset="1" stop-color="#020307"/></radialGradient>
+ <radialGradient id="nebula"><stop stop-color="#dbeafe" stop-opacity=".45"/><stop offset=".3" stop-color="#94a3b8" stop-opacity=".19"/><stop offset="1" stop-color="#111827" stop-opacity="0"/></radialGradient>
+ <linearGradient id="silver" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#cbd5e1"/><stop offset="1" stop-color="#64748b"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="17"/></filter><filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
 </defs>
-<rect width="1200" height="560" rx="28" fill="url(#bg)"/>
-<ellipse cx="895" cy="275" rx="360" ry="310" fill="url(#glow)"/>
-<g fill="#e2e8f0">
- <circle cx="58" cy="62" r="1.5"/><circle cx="178" cy="42" r="1"/><circle cx="290" cy="88" r="1.4"/><circle cx="430" cy="35" r="1"/><circle cx="545" cy="90" r="1.6"/><circle cx="685" cy="45" r="1"/><circle cx="790" cy="82" r="1.4"/><circle cx="930" cy="42" r="1"/><circle cx="1090" cy="80" r="1.5"/><circle cx="1150" cy="190" r="1"/><circle cx="70" cy="220" r="1"/><circle cx="220" cy="300" r="1.4"/><circle cx="380" cy="235" r="1"/><circle cx="515" cy="340" r="1.3"/><circle cx="650" cy="210" r="1"/><circle cx="770" cy="455" r="1.3"/><circle cx="1020" cy="420" r="1.4"/><circle cx="1130" cy="500" r="1"/><circle cx="940" cy="520" r="1.5"/><circle cx="120" cy="480" r="1.2"/>
+<rect width="1200" height="560" rx="26" fill="url(#space)"/>
+<ellipse cx="850" cy="280" rx="430" ry="270" fill="url(#nebula)"/>
+<ellipse cx="840" cy="280" rx="310" ry="135" transform="rotate(-27 840 280)" fill="none" stroke="#94a3b8" stroke-opacity=".11" stroke-width="54" filter="url(#blur)"/>
+<g fill="none" stroke-linecap="round">
+ <path d="M590 290 C680 95 970 70 1080 220 C1190 370 1000 470 865 420 C720 365 790 230 900 220 C1000 210 1030 300 980 340" stroke="#cbd5e1" stroke-opacity=".19" stroke-width="25" filter="url(#blur)"/>
+ <path d="M590 290 C680 95 970 70 1080 220 C1190 370 1000 470 865 420 C720 365 790 230 900 220 C1000 210 1030 300 980 340" stroke="#e2e8f0" stroke-opacity=".35" stroke-width="2"/>
+ <path d="M620 300 C710 155 940 115 1040 235 C1110 325 1000 420 895 395" stroke="#94a3b8" stroke-opacity=".22" stroke-width="3" stroke-dasharray="3 12"/>
 </g>
-<g stroke="#94a3b8" fill="none" opacity=".22">
- <path d="M680 30 C1010 95 1120 250 1060 510" stroke-width="1"/>
- <path d="M720 15 C1060 105 1160 270 1090 530" stroke-width="1"/>
- <path d="M620 70 C900 150 1010 330 980 520" stroke-width="1"/>
+<g fill="#f8fafc">
+ <circle cx="60" cy="65" r="1.5"/><circle cx="160" cy="42" r="1"/><circle cx="280" cy="90" r="1.7"/><circle cx="410" cy="45" r="1"/><circle cx="540" cy="105" r="1.3"/><circle cx="680" cy="40" r="1.2"/><circle cx="790" cy="75" r="1"/><circle cx="960" cy="45" r="1.5"/><circle cx="1110" cy="85" r="1"/><circle cx="1160" cy="180" r="1.6"/><circle cx="70" cy="230" r="1.2"/><circle cx="210" cy="300" r="1"/><circle cx="350" cy="250" r="1.5"/><circle cx="480" cy="360" r="1"/><circle cx="610" cy="470" r="1.4"/><circle cx="760" cy="510" r="1"/><circle cx="1030" cy="470" r="1.5"/><circle cx="1140" cy="510" r="1"/><circle cx="930" cy="535" r="1.2"/><circle cx="120" cy="490" r="1.4"/><circle cx="500" cy="180" r="1"/><circle cx="740" cy="180" r="1.4"/><circle cx="1080" cy="300" r="1.2"/>
 </g>
-<!-- right-side orbital emblem -->
-<circle cx="905" cy="275" r="198" fill="none" stroke="#64748b" stroke-opacity=".35" stroke-width="1.5"/>
-<ellipse cx="905" cy="275" rx="245" ry="92" transform="rotate(-28 905 275)" fill="none" stroke="#cbd5e1" stroke-opacity=".5" stroke-width="2"/>
-<ellipse cx="905" cy="275" rx="245" ry="92" transform="rotate(42 905 275)" fill="none" stroke="#64748b" stroke-opacity=".4" stroke-width="1.5"/>
-<circle cx="905" cy="275" r="160" fill="#0b1220" fill-opacity=".55" stroke="#cbd5e1" stroke-opacity=".18"/>
-<circle cx="905" cy="275" r="145" fill="none" stroke="#e2e8f0" stroke-opacity=".12" stroke-dasharray="2 9"/>
-<circle cx="905" cy="275" r="120" fill="url(#glow)"/>
-<path d="M790 286 C830 220 860 210 905 220 C950 210 982 232 1008 285 C1001 345 964 379 905 380 C846 379 808 345 790 286Z" fill="#0b111b" stroke="url(#silver)" stroke-width="3"/>
-<!-- octocat-inspired clean silhouette -->
-<path d="M842 253 L830 208 L866 229 Q905 215 944 229 L980 208 L968 255 Q986 278 978 307 Q963 345 905 350 Q847 345 832 307 Q824 278 842 253Z" fill="url(#silver)" opacity=".96"/>
-<path d="M861 275 Q875 264 887 276 M923 276 Q935 264 949 275" fill="none" stroke="#101722" stroke-width="7" stroke-linecap="round"/>
-<path d="M891 302 Q905 312 919 302" fill="none" stroke="#101722" stroke-width="5" stroke-linecap="round"/>
-<path d="M850 326 Q905 355 960 326" fill="none" stroke="#101722" stroke-width="4" opacity=".6"/>
-<circle cx="1040" cy="155" r="5" fill="#f8fafc"/><circle cx="1040" cy="155" r="14" fill="#e2e8f0" opacity=".18" filter="url(#soft)"/>
-<circle cx="748" cy="370" r="3" fill="#f8fafc"/><circle cx="748" cy="370" r="12" fill="#e2e8f0" opacity=".2" filter="url(#soft)"/>
-<path d="M685 405 L1120 405" stroke="url(#beam)" stroke-width="1"/>
-<!-- left typography -->
-<text x="82" y="88" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="15" letter-spacing="5">H A R I   S U D A N   /   PORTFOLIO</text>
-<rect x="82" y="116" width="54" height="3" rx="2" fill="#e2e8f0"/>
-<text x="78" y="218" fill="#f8fafc" font-family="Arial,sans-serif" font-size="66" font-weight="700">Hi, I'm Hari</text>
-<text x="82" y="270" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="34" font-weight="500">Sudan S.</text>
-<text x="84" y="319" fill="#94a3b8" font-family="Arial,sans-serif" font-size="20" letter-spacing="1.2">CYBER SECURITY STUDENT</text>
-<text x="84" y="355" fill="#94a3b8" font-family="Arial,sans-serif" font-size="17">Building. Learning. Securing.</text>
-<rect x="82" y="395" width="520" height="1" fill="url(#beam)"/>
-<g font-family="Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="1">
- <rect x="82" y="425" width="112" height="42" rx="9" fill="#111827" stroke="#64748b" stroke-opacity=".65"/><text x="138" y="452" fill="#e2e8f0" text-anchor="middle">JAVA</text>
- <rect x="207" y="425" width="112" height="42" rx="9" fill="#111827" stroke="#64748b" stroke-opacity=".65"/><text x="263" y="452" fill="#e2e8f0" text-anchor="middle">C / C++</text>
- <rect x="332" y="425" width="142" height="42" rx="9" fill="#111827" stroke="#64748b" stroke-opacity=".65"/><text x="403" y="452" fill="#e2e8f0" text-anchor="middle">CYBERSEC</text>
- <rect x="487" y="425" width="112" height="42" rx="9" fill="#111827" stroke="#64748b" stroke-opacity=".65"/><text x="543" y="452" fill="#e2e8f0" text-anchor="middle">GITHUB</text>
+<g fill="#dbeafe" opacity=".65"><path d="M180 150v14m-7-7h14" stroke="#dbeafe"/><path d="M470 80v12m-6-6h12" stroke="#dbeafe"/><path d="M1110 390v14m-7-7h14" stroke="#dbeafe"/></g>
+<circle cx="1060" cy="150" r="35" fill="#cbd5e1" opacity=".08" filter="url(#glow)"/><circle cx="1060" cy="150" r="20" fill="#a8b3c2" stroke="#e2e8f0" stroke-opacity=".55"/><path d="M1043 144q17-13 34 0" stroke="#fff" stroke-opacity=".45" fill="none"/>
+<circle cx="720" cy="420" r="14" fill="#64748b" stroke="#cbd5e1" stroke-opacity=".45"/><ellipse cx="720" cy="420" rx="26" ry="7" transform="rotate(-20 720 420)" fill="none" stroke="#cbd5e1" stroke-opacity=".5"/>
+<g>
+ <text x="76" y="82" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="14" letter-spacing="5">H A R I   S U D A N   /   PORTFOLIO</text>
+ <path d="M78 112h64" stroke="url(#silver)" stroke-width="3"/>
+ <text x="72" y="218" fill="#fff" font-family="Arial,sans-serif" font-size="65" font-weight="700">Hi, I'm Hari</text>
+ <text x="78" y="272" fill="url(#silver)" font-family="Arial,sans-serif" font-size="36">Sudan S.</text>
+ <text x="80" y="322" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="19" letter-spacing="2">CSE • CYBER SECURITY</text>
+ <text x="80" y="359" fill="#94a3b8" font-family="Arial,sans-serif" font-size="17">Building. Learning. Securing.</text>
+ <path d="M78 394h475" stroke="#94a3b8" stroke-opacity=".35"/>
+ <g font-family="Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="1">
+ <rect x="78" y="420" width="105" height="40" rx="8" fill="#111827" stroke="#64748b"/><text x="130" y="445" text-anchor="middle" fill="#e2e8f0">JAVA</text>
+ <rect x="195" y="420" width="105" height="40" rx="8" fill="#111827" stroke="#64748b"/><text x="247" y="445" text-anchor="middle" fill="#e2e8f0">C / C++</text>
+ <rect x="312" y="420" width="132" height="40" rx="8" fill="#111827" stroke="#64748b"/><text x="378" y="445" text-anchor="middle" fill="#e2e8f0">CYBERSEC</text>
+ <rect x="456" y="420" width="105" height="40" rx="8" fill="#111827" stroke="#64748b"/><text x="508" y="445" text-anchor="middle" fill="#e2e8f0">GITHUB</text>
+ </g>
+ <text x="80" y="505" fill="#64748b" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">EXPLORE • CREATE • PROTECT</text>
 </g>
-<text x="84" y="510" fill="#64748b" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">EXPLORE • CREATE • PROTECT</text>
-<rect x="25" y="25" width="1150" height="510" rx="22" fill="none" stroke="#94a3b8" stroke-opacity=".35"/>
+<g transform="translate(865 260)">
+ <circle r="105" fill="#080d18" fill-opacity=".7" stroke="#cbd5e1" stroke-opacity=".35"/>
+ <circle r="91" fill="none" stroke="#94a3b8" stroke-opacity=".28" stroke-dasharray="2 8"/>
+ <ellipse rx="145" ry="48" transform="rotate(-28)" fill="none" stroke="#cbd5e1" stroke-opacity=".58" stroke-width="2"/>
+ <path d="M-49 -12l-11-47 39 22q36-12 72 0l39-22-11 48q18 20 11 49-12 39-75 42-63-3-75-42-7-29 11-50z" fill="url(#silver)"/>
+ <path d="M-36 5q12-10 24 0m24 0q12-10 24 0" fill="none" stroke="#111827" stroke-width="6" stroke-linecap="round"/>
+ <path d="M-13 29q13 10 26 0" fill="none" stroke="#111827" stroke-width="4" stroke-linecap="round"/>
+ <path d="M-42 51q42 23 84 0" fill="none" stroke="#111827" stroke-opacity=".45" stroke-width="3"/>
+</g>
+<rect x="20" y="20" width="1160" height="520" rx="20" fill="none" stroke="#94a3b8" stroke-opacity=".25"/>
 </svg>
