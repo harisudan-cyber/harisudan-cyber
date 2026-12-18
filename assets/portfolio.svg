@@ -36,11 +36,11 @@
 <text x="688" y="396" fill="#FFFFFF" font-size="14">$ build --project</text><text x="688" y="420" fill="#FFFFFF" font-size="14">smart-hostel-management-system <tspan fill="#B0B0B0">✓</tspan></text>
 <rect x="76" y="485" width="1048" height="170" rx="18" fill="url(#glass)" stroke="#ffffff" stroke-opacity=".20"/>
 <text x="600" y="521" fill="#f8fafc" font-size="21" font-weight="650" text-anchor="middle">TECH STACK &amp; SKILLS</text>
-<text x="600" y="544" fill="#8995a8" font-size="12" text-anchor="middle">Tools and technologies I'm learning and building with</text>
-<g text-anchor="middle" font-size="13" fill="#e2e8f0">
+<text x="600" y="544" fill="#888888" font-size="12" text-anchor="middle">Tools and technologies I'm learning and building with</text>
+<g text-anchor="middle" font-size="13" fill="#dddddd">
 <rect x="108" y="565" width="105" height="65" rx="10" fill="#05080d" fill-opacity=".55" stroke="#ffffff" stroke-opacity=".12"/><text x="160" y="592" font-size="20" font-weight="700" fill="#FFFFFF">C</text><text x="160" y="615">C Language</text>
 <rect x="230" y="565" width="105" height="65" rx="10" fill="#05080d" fill-opacity=".55" stroke="#ffffff" stroke-opacity=".12"/><text x="282" y="592" font-size="20" font-weight="700" fill="#FFFFFF">C++</text><text x="282" y="615">C++</text>
-<rect x="352" y="565" width="105" height="65" rx="10" fill="#05080d" fill-opacity=".55" stroke="#ffffff" stroke-opacity=".12"/><text x="404" y="592" font-size="20" font-weight="700" fill="#FFFFFF">☕</text><text x="404" y="615">Java</text>
+<rect x="352" y="565" width="105" height="65" rx="10" fill="#05080d" fill-opacity=".55" stroke="#ffffff" stroke-opacity=".12"/><text x="404" y="592" font-size="20" font-weight="700" fill="#FFFFFF">J</text><text x="404" y="615">Java</text>
 <rect x="474" y="565" width="105" height="65" rx="10" fill="#05080d" fill-opacity=".55" stroke="#ffffff" stroke-opacity=".12"/><text x="526" y="592" font-size="20" font-weight="700" fill="#FFFFFF">&lt;/&gt;</text><text x="526" y="615">HTML</text>
 <rect x="596" y="565" width="105" height="65" rx="10" fill="#05080d" fill-opacity=".55" stroke="#ffffff" stroke-opacity=".12"/><text x="648" y="592" font-size="20" font-weight="700" fill="#FFFFFF">#</text><text x="648" y="615">CSS</text>
 <rect x="718" y="565" width="105" height="65" rx="10" fill="#05080d" fill-opacity=".55" stroke="#ffffff" stroke-opacity=".12"/><text x="770" y="592" font-size="20" font-weight="700" fill="#f8fafc">⑂</text><text x="770" y="615">Git</text>
