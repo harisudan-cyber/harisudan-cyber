@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="portfolio-banner.webp" width="100%" alt="Hari Sudan S — silver orbital cyber security developer portfolio" />
+<img src="assets/portfolio-banner.webp?v=20261218" width="100%" alt="Hari Sudan S — silver orbital cyber security developer portfolio" />
 
 <div align="center"><sub>✦ LEARN&nbsp; / &nbsp;BUILD&nbsp; / &nbsp;SECURE&nbsp; / &nbsp;REPEAT ✦</sub></div>
 
