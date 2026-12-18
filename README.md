@@ -84,11 +84,11 @@ A project focused on making hostel activities easier to manage through a digital
 
 </div>
 
-<img src="assets/section-snake.svg" width="100%" alt="Contribution Snake" />
+![Contribution Snake](https://raw.githubusercontent.com/harisudan-cyber/harisudan-cyber/main/assets/section-snake.svg)
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/harisudan-cyber/harisudan-cyber/output/github-contribution-grid-snake.svg?v=47f56d6" width="100%" alt="Animated contribution snake with green contribution levels and a white snake" />
+![Animated contribution snake](https://raw.githubusercontent.com/harisudan-cyber/harisudan-cyber/output/github-contribution-grid-snake.svg)
 
 </div>
 
