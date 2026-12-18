@@ -7,6 +7,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-10151C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harisudan-cyber)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-10151C?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hari-sudan-s-571298378/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Practice-10151C?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/harisudans/)
+[![Email](https://img.shields.io/badge/Email-Contact-10151C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harisudans.gdr@gmail.com)
 
 </div>
 
