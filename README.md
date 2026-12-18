@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="assets/portfolio.svg" width="100%" alt="Hari Sudan S — premium dark glass developer portfolio" />
+<img src="assets/portfolio.svg" width="100%" alt="Hari Sudan S — monochrome galaxy developer portfolio" />
+<img src="assets/animated-tagline.svg" width="100%" alt="Learn, build, secure, repeat" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harisudan-cyber)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hari-sudan-s-571298378/)
@@ -41,7 +42,7 @@ I enjoy building useful software, strengthening my programming fundamentals, sol
 
 </div>
 
-## Featured Project
+<img src="assets/section-project.svg" width="100%" alt="Featured Project" />
 
 ### Smart Hostel Management System
 
@@ -59,24 +60,26 @@ A project focused on making hostel activities easier to manage through a digital
 - Practising Data Structures & Algorithms and coding challenges
 - Exploring cybersecurity concepts
 
-## Coding Profile
+<img src="assets/section-coding.svg" width="100%" alt="Coding Profiles" />
 
 <div align="center">
 
+<a href="https://leetcode.com/u/harisudans/"><img src="assets/leetcode-banner.svg" width="82%" alt="Open Hari Sudan LeetCode profile" /></a>
+
 <a href="https://leetcode.com/u/harisudans/">
-  <img src="https://leetcard.jacoblin.cool/harisudans?theme=dark&font=Inter&border=000000&background=0D1117&text=E6EDF3&title=FFFFFF&icon=FFFFFF" width="82%" alt="LeetCode profile statistics" />
+  <img src="https://leetcard.jacoblin.cool/harisudans?theme=dark&font=Inter&border=8B949E&background=0D1117&text=F0F6FC&title=FFFFFF&icon=FFFFFF" width="82%" alt="LeetCode profile statistics" />
 </a>
 
 </div>
 
-## GitHub Overview
+<img src="assets/section-analytics.svg" width="100%" alt="GitHub Analytics" />
 
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=harisudan-cyber&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&rank_icon=github" height="165" alt="GitHub statistics" />
 
 
-<img src="https://streak-stats.demolab.com?user=harisudan-cyber&hide_border=true&background=0D1117&ring=8B949E&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=888888" width="82%" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com/?user=harisudan-cyber&background=0D1117&border=8B949E&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=E6EDF3&dates=C9D1D9" width="82%" alt="GitHub contribution streak" />
 
 </div>
 
