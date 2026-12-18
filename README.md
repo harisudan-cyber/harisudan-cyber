@@ -65,10 +65,10 @@ A project focused on making hostel activities easier to manage through a digital
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=harisudan-cyber&show_icons=true&hide_border=true&bg_color=080b12&title_color=c4b5fd&text_color=cbd5e1&icon_color=67e8f9&rank_icon=github" height="165" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harisudan-cyber&layout=compact&hide_border=true&bg_color=080b12&title_color=c4b5fd&text_color=cbd5e1" height="165" alt="Most used languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=harisudan-cyber&show_icons=true&hide_border=true&bg_color=080b12&title_color=d8b4fe&text_color=cbd5e1&icon_color=c084fc&rank_icon=github" height="165" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harisudan-cyber&layout=compact&hide_border=true&bg_color=080b12&title_color=d8b4fe&text_color=cbd5e1" height="165" alt="Most used languages" />
 
-<img src="https://streak-stats.demolab.com?user=harisudan-cyber&hide_border=true&background=080b12&ring=a78bfa&fire=67e8f9&currStreakLabel=c4b5fd&sideLabels=cbd5e1&dates=94a3b8" width="82%" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=harisudan-cyber&hide_border=true&background=080b12&ring=a78bfa&fire=c084fc&currStreakLabel=d8b4fe&sideLabels=cbd5e1&dates=94a3b8" width="82%" alt="GitHub contribution streak" />
 
 </div>
 
