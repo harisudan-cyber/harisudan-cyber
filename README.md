@@ -1,151 +1,104 @@
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Bottom Line" width="100%" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:0B1220,45:172554,100:312E81&text=HARI%20SUDAN%20S&fontSize=48&fontColor=F8FAFC&fontAlignY=42&desc=Software%20Development%20%7C%20Cybersecurity%20%7C%20Problem%20Solving&descSize=15&descAlignY=68&animation=fadeIn" />
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=21&duration=2800&pause=900&color=93C5FD&center=true&vCenter=true&width=720&lines=Building+projects+and+learning+every+day;Exploring+software+development;Strengthening+my+DSA+fundamentals;Growing+in+Cybersecurity" alt="Typing introduction" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/ B.E.-CSE%20(Cyber%20Security)-172554?style=for-the-badge&labelColor=0F172A" />
+<img src="https://img.shields.io/badge/Karpagam%20Academy-Coimbatore-1E3A8A?style=for-the-badge&labelColor=0F172A" />
+<img src="https://img.shields.io/badge/India-Tamil%20Nadu-312E81?style=for-the-badge&labelColor=0F172A" />
+
 </div>
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B0082,50:6A5ACD,100:8A2BE2&height=250&section=header&text=HARI%20SUDAN%20S&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=40"/>
-</p>
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&color=8A2BE2&center=true&vCenter=true&width=900&lines=;Full+Stack+Developer;AI+Explorer;Hackathon+Participant" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/B.E-CSE%20(Cyber%20Security)-6A5ACD?style=for-the-badge"/><br>
-  <img src="https://img.shields.io/badge/Karpagam%20University-Coimbatore-4B0082?style=for-the-badge"/><br>
-  <img src="https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-8A2BE2?style=for-the-badge"/>
-</p>
-<h1 align="center">Hey 👋 I'm Hari Sudan S</h1>
 
-<h4 align="center">
-I'm a Computer Science and Engineering (Cyber Security) student from Tamil Nadu, India. I'm passionate about programming, cybersecurity, and software development. I enjoy solving coding challenges, building projects, and continuously improving my technical skills.
-</h4>
+---
 
-<h2 align="center">👨‍💻 About Me</h2>
+## ✦ About Me
 
-<h4 align="center">
-✨ Passionate about Programming, Cybersecurity, and Technology
-<br><br>
-🎓 Currently pursuing 2nd Year B.E. CSE (Cyber Security) at Karpagam Academy of Higher Education
-<br><br>
-💻 Skills: C, C++, Java, HTML, and CSS
-<br><br>
-📚 Currently improving my problem-solving skills and learning Data Structures and Algorithms
-<br><br>
-🚀 Project: Smart Hostel Management System
-<br><br>
-🎯 Goal: To become an IT Officer and develop strong expertise in Cybersecurity
-<br><br>
-🏏 Fun Fact: I enjoy listening to music and watching cricket in my free time!
-</h4>
-<h2 data-importer="text" align="center">💻 Languages and Tools</h2>
-<div data-importer="techs" align="center">
-  <img src="https://cdn.simpleicons.org/c/A8B9CC" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/css/1572B6" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/typescript/3178C6" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=firebase" height="40" alt="firebase logo"  />
-  <img width="12" />
-</div>
-<h2 align="center">📜 Certifications</h2>
+Hello! I'm **Hari Sudan S**, a second-year B.E. Computer Science and Engineering student specializing in Cyber Security at **Karpagam Academy of Higher Education**.
 
-<h4 align="center">
-🏅 NPTEL – Ethics and Entrepreneurial Strategy
-<br><br>
-🥇 English Typing – Successfully Passed
-</h4>
-<h2 align="center">🏆 Achievements</h2>
+I'm interested in building useful software, strengthening my programming fundamentals, and exploring cybersecurity. I enjoy learning by creating projects and solving coding problems.
 
-<h4 align="center">
-💻 Practicing Data Structures and Algorithms
-<br><br>
-🚀 Developed a Smart Hostel Management System
-<br><br>
-🔐 Exploring Cybersecurity Concepts and Technologies
-<br><br>
-🧠 Continuously Improving Problem-Solving Skills
-<br><br>
-🌱 Actively Learning Programming and Software Development
-</h4>
-<h2 data-importer="text" align="center">🌐 Connect with me</h2>
-<div data-importer="socials" align="center">
-  <a href="mailto:harisudans.gdr@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
- <a href="https://leetcode.com/u/harisudans/" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="harisudans" height="37" width="44" />
-</a>
-  <a href="https://www.linkedin.com/in/hari-sudan-s-571298378/" target="_blank">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="44" height="37" alt="LinkedIn logo"/>
-</a>
- <a href="https://github.com/harisudan-cyber" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-</div>
-<h2 align="center">👨‍💻 LeetCode Profile</h2>
+- 🎓 B.E. CSE (Cyber Security) — 2nd Year
+- 💻 Programming: C, C++ and Java
+- 🌐 Web fundamentals: HTML and CSS
+- 🧩 Practising Data Structures & Algorithms
+- 🚀 Current project: **Smart Hostel Management System**
+- 🎯 Goal: Grow as a software professional with strong cybersecurity knowledge
+- 🏏 Outside tech: Cricket and music
 
-<p align="center">
-  <img 
-    src="https://leetcard.jacoblin.cool/harisudans?theme=dark&font=Baloo&ext=heatmap"
-    alt="harisudans LeetCode Stats"
-    width="800"
-  />
-</p>
-<h2 data-importer="text" align="center">👨‍💻 Profile viewers</h2>
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=harisudan-cyber&label=PROFILE%20VIEWS&color=229ED1&style=for-the-badge" width="250"/>
-</div>
-<h2 align="center">📊 GitHub Stats</h2>
+## ✦ Tech Stack
 
 <div align="center">
 
-<img height="169em" src="https://github-readme-streak-stats-eight.vercel.app/?user=harisudan-cyber&theme=radical" alt="GitHub Streak"/>
-
-<img height="169em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=harisudan-cyber&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages"/>
-
-<img height="169em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=harisudan-cyber&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="Hari Sudan's GitHub Stats"/>
-
-<img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harisudan-cyber&theme=radical"/>
-
-<img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harisudan-cyber&theme=radical"/>
-
-<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=harisudan-cyber&theme=radical"/>
-
-<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harisudan-cyber&theme=radical"/>
-
-<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=harisudan-cyber&theme=radical&utcOffset=5.5"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,git,github,vscode,firebase&theme=dark" />
 
 </div>
-<h2 data-importer="text" align="center">🐍 Contribution Snake</h2>
-<p align="center">
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
-</p>
-<p align="center">
-⭐ Feel free to explore my repositories and projects!
-<br>
-If you find my work interesting, don't forget to ⭐ star and follow 😊
-</p>
 
-<h2 align="center">
-"Passionate about coding, exploring cybersecurity, and building innovative solutions for a better future."
-</h2>
-<!-- Animated Footer Wave -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>
-</p>
+## ✦ Featured Project
+
+<table>
+<tr>
+<td width="100%">
+
+### 🏨 Smart Hostel Management System
+
+A project focused on making hostel activities easier to manage through a digital system.
+
+**Areas of work**
+- Student and warden workflows
+- Hostel attendance and QR-based scanning
+- Room allocation and student management
+- Home-pass communication workflow
+
+</td>
+</tr>
+</table>
+
+## ✦ Certifications & Achievements
+
+| Area | Details |
+|:--|:--|
+| 📜 NPTEL | Ethics and Entrepreneurial Strategy |
+| ⌨️ Typing | English Typing — Passed |
+| 🧠 Problem Solving | Practising DSA and coding challenges |
+| 🔐 Learning | Exploring cybersecurity concepts |
+
+## ✦ Coding Profile
+
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Bottom Line" width="100%" />
+
+<a href="https://leetcode.com/u/harisudans/">
+  <img src="https://leetcard.jacoblin.cool/harisudans?theme=dark&font=Inter&ext=heatmap" width="82%" alt="LeetCode profile statistics" />
+</a>
+
+</div>
+
+## ✦ GitHub Overview
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=harisudan-cyber&show_icons=true&hide_border=true&bg_color=0B1220&title_color=93C5FD&text_color=CBD5E1&icon_color=818CF8&rank_icon=github" height="165" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harisudan-cyber&layout=compact&hide_border=true&bg_color=0B1220&title_color=93C5FD&text_color=CBD5E1" height="165" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=harisudan-cyber&hide_border=true&background=0B1220&ring=818CF8&fire=93C5FD&currStreakLabel=93C5FD&sideLabels=CBD5E1&dates=94A3B8" width="82%" alt="GitHub contribution streak" />
+
+</div>
+
+## ✦ Connect
+
+<div align="center">
+
+<a href="mailto:harisudans.gdr@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
+<a href="https://www.linkedin.com/in/hari-sudan-s-571298378/"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
+<a href="https://leetcode.com/u/harisudans/"><img src="https://img.shields.io/badge/LeetCode-0F172A?style=for-the-badge&logo=leetcode&logoColor=FFA116" /></a>
+<a href="https://github.com/harisudan-cyber"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=FFFFFF" /></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,55:172554,100:0B1220&height=100&section=footer" width="100%" />
+
+<sub>Thanks for visiting my profile. Always learning, building, and improving.</sub>
+
 </div>
