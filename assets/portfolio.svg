@@ -29,11 +29,11 @@
 <text x="262" y="411" fill="#FFFFFF" font-size="13">LET'S CONNECT</text>
 <rect x="660" y="135" width="465" height="310" rx="17" fill="#000000" fill-opacity=".34" stroke="#ffffff" stroke-opacity=".22"/>
 <rect x="660" y="135" width="465" height="43" rx="17" fill="#ffffff" fill-opacity=".055"/>
-<circle cx="685" cy="156" r="5" fill="#AAAAAA"/><circle cx="703" cy="156" r="5" fill="#FFFFFF"/><circle cx="721" cy="156" r="5" fill="#BBBBBB"/>
+<circle cx="685" cy="156" r="5" fill="#A0A0A0"/><circle cx="703" cy="156" r="5" fill="#FFFFFF"/><circle cx="721" cy="156" r="5" fill="#B0B0B0"/>
 <text x="750" y="160" fill="#BDBDBD" font-size="12">hari@developer: ~</text>
 <text x="688" y="214" fill="#FFFFFF" font-size="14">$ whoami</text><text x="688" y="241" fill="#f8fafc" font-size="15">Hari Sudan S</text>
 <text x="688" y="281" fill="#FFFFFF" font-size="14">$ focus --current</text><text x="688" y="308" fill="#D0D0D0" font-size="14">software-development</text><text x="688" y="332" fill="#D0D0D0" font-size="14">cybersecurity</text><text x="688" y="356" fill="#D0D0D0" font-size="14">data-structures-and-algorithms</text>
-<text x="688" y="396" fill="#FFFFFF" font-size="14">$ build --project</text><text x="688" y="420" fill="#FFFFFF" font-size="14">smart-hostel-management-system <tspan fill="#BBBBBB">✓</tspan></text>
+<text x="688" y="396" fill="#FFFFFF" font-size="14">$ build --project</text><text x="688" y="420" fill="#FFFFFF" font-size="14">smart-hostel-management-system <tspan fill="#B0B0B0">✓</tspan></text>
 <rect x="76" y="485" width="1048" height="170" rx="18" fill="url(#glass)" stroke="#ffffff" stroke-opacity=".20"/>
 <text x="600" y="521" fill="#f8fafc" font-size="21" font-weight="650" text-anchor="middle">TECH STACK &amp; SKILLS</text>
 <text x="600" y="544" fill="#8995a8" font-size="12" text-anchor="middle">Tools and technologies I'm learning and building with</text>
