@@ -67,7 +67,7 @@ A project focused on making hostel activities easier to manage through a digital
 <a href="https://leetcode.com/u/harisudans/"><img src="assets/leetcode-banner.svg" width="82%" alt="Open Hari Sudan LeetCode profile" /></a>
 
 <a href="https://leetcode.com/u/harisudans/">
-  <img src="https://leetcard.jacoblin.cool/harisudans?theme=dark&font=Inter&bg=0D1117&border=8B949E&text=F0F6FC&title=FFFFFF&icon=FFFFFF" width="82%" alt="LeetCode profile statistics" />
+  <img src="https://leetcard.jacoblin.cool/harisudans?theme=dark&font=Inter&border=1&radius=12&cache=0" width="82%" alt="LeetCode profile statistics" />
 </a>
 
 </div>
