@@ -15,30 +15,12 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate contribution snake
+      - name: Generate animated contribution snake
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-dark&color_snake=ffffff&color_dots=161b22,14532d,16a34a,4ade80,bbf7d0
-      - name: Inline contribution cell colors and preserve snake animation
-        run: |
-          python - <<'PY'
-          import re
-          from pathlib import Path
-          p = Path("dist/github-contribution-grid-snake.svg")
-          svg = p.read_text()
-          style_match = re.search(r"<style>(.*?)</style>", svg, re.S)
-          style = style_match.group(1)
-          colors = {k: "#" + v for k, v in re.findall(r"--(c[0-4]|ce):([0-9a-fA-F]{6})", style)}
-          classes = {k: colors[v] for k, v in re.findall(r"\.c\.(c[0-9a-z]+)\{fill:var\(--(c[0-4]|ce)\)", style)}
-          def paint(m):
-              cls = m.group(1) or ""
-              fill = classes.get(cls, "#161b22") if cls else "#161b22"
-              return f'<rect{m.group(2)} fill="{fill}" />'
-          svg = re.sub(r'<rect class="c(?: ([^"]+))?"([^>]*)/>', paint, svg)
-          p.write_text(svg)
-          PY
+            dist/github-contribution-grid-snake.svg?palette=github-dark&color_snake=ffffff&color_dots=161b22,0e4429,006d32,26a641,39d353
       - name: Publish snake to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
