@@ -98,9 +98,11 @@ A digital hostel management project designed to simplify everyday hostel activit
 
 <div align="center">
 
-<a href="mailto:harisudans.gdr@gmail.com"><img src="https://img.shields.io/badge/Email-10151C?style=for-the-badge&logo=gmail&logoColor=FFFFFF" /></a>
+<a href="mailto:harisudans.gdr@gmail.com"><img src="https://img.shields.io/badge/Email_Contact-10151C?style=for-the-badge&logo=gmail&logoColor=FFFFFF" /></a>
 <a href="https://www.linkedin.com/in/hari-sudan-s-571298378/"><img src="https://img.shields.io/badge/LinkedIn-10151C?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" /></a>
-<a href="https://leetcode.com/u/harisudans/"><img src="https://img.shields.io/badge/LeetCode-10151C?style=for-the-badge&logo=leetcode&logoColor=FFFFFF" /></a>
+<a href="https://leetcode.com/u/harisudans/"><img src="https://img.shields.io/badge/LeetCode_Practice-10151C?style=for-the-badge&logo=leetcode&logoColor=FFFFFF" /></a>
+
+<sub>✉️ <a href="mailto:harisudans.gdr@gmail.com">harisudans.gdr@gmail.com</a></sub>
 
 <br/><br/>
 
