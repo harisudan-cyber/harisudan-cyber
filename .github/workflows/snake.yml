@@ -15,20 +15,21 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate contribution grid
+      - name: Generate contribution snake
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-dark&color_snake=ffffff&color_dots=161b22,0e4429,006d32,26a641,39d353
-      - name: Make contribution colors GitHub-safe
+            dist/github-contribution-grid-snake.svg?palette=github-dark&color_snake=ffffff&color_dots=161b22,14532d,16a34a,4ade80,bbf7d0
+      - name: Inline contribution cell colors and preserve snake animation
         run: |
           python - <<'PY'
           import re
           from pathlib import Path
           p = Path("dist/github-contribution-grid-snake.svg")
           svg = p.read_text()
-          style = re.search(r"<style>(.*?)</style>", svg, re.S).group(1)
+          style_match = re.search(r"<style>(.*?)</style>", svg, re.S)
+          style = style_match.group(1)
           colors = {k: "#" + v for k, v in re.findall(r"--(c[0-4]|ce):([0-9a-fA-F]{6})", style)}
           classes = {k: colors[v] for k, v in re.findall(r"\.c\.(c[0-9a-z]+)\{fill:var\(--(c[0-4]|ce)\)", style)}
           def paint(m):
@@ -36,13 +37,9 @@ jobs:
               fill = classes.get(cls, "#161b22") if cls else "#161b22"
               return f'<rect{m.group(2)} fill="{fill}" />'
           svg = re.sub(r'<rect class="c(?: ([^"]+))?"([^>]*)/>', paint, svg)
-          svg = re.sub(r'<rect class="[us] [^"]+"[^>]*/>', "", svg)
-          svg = re.sub(r"<style>.*?</style>", "", svg, flags=re.S)
-          snake = '<path d="M4 132 C42 116 78 148 116 132 S190 116 228 132 S302 148 340 132 S414 116 452 132 S526 148 564 132 S638 116 676 132 S750 148 788 132 S830 122 858 132" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/><circle cx="858" cy="132" r="5" fill="#39D353"/>'
-          svg = svg.replace("</svg>", snake + "</svg>")
           p.write_text(svg)
           PY
-      - name: Publish contribution graphic
+      - name: Publish snake to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
