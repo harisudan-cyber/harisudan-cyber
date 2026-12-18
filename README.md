@@ -24,7 +24,7 @@ I enjoy building useful software, strengthening my programming fundamentals, sol
 
 </div>
 
-<img src="assets/section-tech.svg" width="100%" alt="Tech Stack and Tools" />
+## Tech Stack & Tools
 
 <div align="center">
 
@@ -56,7 +56,7 @@ A digital hostel management project designed to simplify everyday hostel activit
 
 </div>
 
-<img src="assets/section-achievements.svg" width="100%" alt="Certifications and Achievements" />
+## Certifications & Achievements
 
 <div align="center">
 
