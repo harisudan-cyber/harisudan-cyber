@@ -1,7 +1,8 @@
 <div align="center">
 
-<img src="assets/portfolio.svg" width="100%" alt="Hari Sudan S — monochrome galaxy developer portfolio" />
-<img src="assets/animated-tagline.svg" width="100%" alt="Learn, build, secure, repeat" />
+<img src="https://raw.githubusercontent.com/harisudan-cyber/harisudan-cyber/main/assets/portfolio.svg" width="100%" alt="Hari Sudan S — black galaxy cyber security developer portfolio" />
+
+<div align="center"><sub>✦ LEARN&nbsp; / &nbsp;BUILD&nbsp; / &nbsp;SECURE&nbsp; / &nbsp;REPEAT ✦</sub></div>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harisudan-cyber)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hari-sudan-s-571298378/)
